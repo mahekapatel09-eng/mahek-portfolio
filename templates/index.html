@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mahek Patel | Portfolio</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav>
+        <h2>MAHEK.</h2>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hello, I'm <span>Mahek Patel</span></h1>
+
+        <h3>B.Com Student | Aspiring Professional</h3>
+
+        <p>
+            Interested in Finance, FinTech, Data Analysis
+            and Business Strategy.
+        </p>
+
+        <a class="btn" href="{{ url_for('static',
+        filename='files/Mahek_CV.pdf') }}" download>
+            Download My CV
+        </a>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+
+        <p>
+            I am a Bachelor of Commerce student at
+            Nagindas Khandwala College.
+
+            I have an interest in finance, technology,
+            data analysis and business strategy.
+
+            I am eager to learn new skills and explore
+            professional opportunities.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills">
+            <div>Microsoft Excel</div>
+            <div>Power BI</div>
+            <div>Canva</div>
+            <div>Tableau</div>
+            <div>Basic Python</div>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+
+        <div class="education-card">
+            <h3>Bachelor of Commerce (B.Com)</h3>
+            <p>Nagindas Khandwala College</p>
+            <p>Expected Graduation: 2027</p>
+        </div>
+
+        <div class="education-card">
+            <h3>FinTech Course</h3>
+            <p>NSE Academy & Arihant Academy</p>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Leadership & Achievements</h2>
+
+        <div class="education-card">
+            <h3>Rotaract Club</h3>
+            <p>
+                Board of Directors (BOD),
+                Rotaract Club of Nagindas Khandwala College.
+            </p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <p>Email: mahekapatel09@gmail.com</p>
+        <p>Phone: +91-9757036759</p>
+
+        <a href="https://www.linkedin.com/in/mahek-patel-720792370/"
+           target="_blank">
+           Visit My LinkedIn
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 Mahek Patel | Personal Portfolio</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,152 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fc;
+    color: #222;
+}
+
+nav {
+    background: #101b35;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #71a8ff;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
+
+.nav-links a:hover {
+    color: #71a8ff;
+}
+
+.hero {
+    background: #101b35;
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.welcome {
+    color: #71a8ff;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #71a8ff;
+}
+
+.hero h3 {
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #71a8ff;
+    color: #101b35;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section:not(.hero) {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #101b35;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+#about p {
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills div {
+    background: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.education-card {
+    background: white;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 650px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.education-card h3 {
+    color: #2458a5;
+    margin-bottom: 10px;
+}
+
+.education-card p {
+    margin: 8px;
+}
+
+#contact a {
+    color: #2458a5;
+}
+
+footer {
+    background: #101b35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
